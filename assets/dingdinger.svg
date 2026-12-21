@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -3 771 106" fill="black" fill-rule="evenodd">
+  <title>Dingdinger</title>
+  <defs>
+    <path id="d" d="M0 0H37C71 0 91 17 91 49C91 81 70 100 37 100H0V99Q6 94 6 84V16Q6 6 0 1ZM21 9V91H36C61 91 75 76 75 50C75 24 61 9 36 9Z"/>
+    <path id="i" d="M0 0H27V1Q21 6 21 16V84Q21 94 27 99V100H0V99Q6 94 6 84V16Q6 6 0 1Z"/>
+    <path id="n" d="M0 0H19L72 73V16Q72 6 66 1V0H88V1Q82 6 82 16V100H73L16 22V84Q16 94 22 99V100H0V99Q6 94 6 84V16Q6 6 0 1Z"/>
+    <path id="g" d="M81 28C73 15 63 7 47 7C27 7 16 23 16 49C16 75 29 93 50 93C59 93 65 91 70 87V68Q70 57 62 55V53H90V54Q85 59 85 68V91C76 97 63 102 49 102C19 102 0 81 0 51C0 21 20-2 49-2C61-2 71 1 77 3L82 0V28Z"/>
+  </defs>
+  <use href="#d"/><use href="#i" x="94"/><use href="#n" x="124"/><use href="#g" x="214"/>
+  <use href="#d" x="307"/><use href="#i" x="401"/><use href="#n" x="431"/><use href="#g" x="521"/>
+  <path transform="translate(614)" d="M0 0H64V21H63Q56 9 45 9H21V44H43Q52 44 57 36H58V61H57Q52 53 43 53H21V91H45Q58 91 66 78H67L65 100H0V99Q6 94 6 84V16Q6 6 0 1Z"/>
+  <path transform="translate(683)" d="M0 0H37C60 0 73 9 73 26C73 40 64 49 48 53L72 87Q80 97 86 99V100H63L32 55H21V84Q21 94 27 99V100H0V99Q6 94 6 84V16Q6 6 0 1ZM21 9V46H34C49 46 57 40 57 27C57 15 49 9 35 9Z"/>
+</svg>
